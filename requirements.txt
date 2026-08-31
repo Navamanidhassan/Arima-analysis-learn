@@ -1,0 +1,7 @@
+matplotlib
+nbformat
+numpy
+pandas
+pmdarima
+scikit-learn
+statsmodels
